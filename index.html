@@ -10,11 +10,11 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="JMX INTERIORS LTD | Edmonton Drywall, Basements & Painting">
     <meta property="og:description" content="Quality boarding, taping, mudding, basement development, and interior painting for Edmonton homes & commercial spaces. Get a free quote.">
-    <meta property="og:image" content="images/imagen (1).webp">
+    <meta property="og:image" content="images/g-15.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="JMX INTERIORS LTD | Edmonton Drywall, Basements & Painting">
     <meta name="twitter:description" content="Quality boarding, taping, mudding, basement development, and interior painting for Edmonton homes & commercial spaces.">
-    <meta name="twitter:image" content="images/imagen (1).webp">
+    <meta name="twitter:image" content="images/g-15.jpg">
 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -381,6 +381,184 @@
             .slider-item { flex: 0 0 260px; }
         }
 
+        /* --- JMX IN ACTION (COMMERCIAL VIDEO SHOWCASE) --- */
+        .video-showcase {
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #0c0c0c 0%, #121212 100%);
+            border-top: 1px solid #222;
+            border-bottom: 1px solid #222;
+            margin-top: 50px;
+        }
+        .video-showcase-header {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 45px;
+        }
+        .video-showcase-header .section-title { margin-bottom: 16px; }
+        .video-showcase-eyebrow {
+            display: inline-block;
+            color: var(--gold-color);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .video-showcase-header p {
+            color: #bdbdbd;
+            font-size: 0.95rem;
+        }
+        .video-grid {
+            max-width: 1120px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+        .video-card {
+            background: #161616;
+            border: 1px solid #2a2a2a;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold-color);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
+        }
+        .video-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            background: #080808;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .video-frame video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+        .video-badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: rgba(10, 10, 10, 0.82);
+            border: 1px solid rgba(212, 175, 55, 0.65);
+            color: var(--white);
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            backdrop-filter: blur(4px);
+            z-index: 2;
+        }
+        .video-badge i { color: var(--gold-color); }
+        .video-toggle-btn {
+            position: absolute;
+            bottom: 14px;
+            right: 14px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(212, 175, 55, 0.75);
+            background: rgba(10, 10, 10, 0.78);
+            color: var(--gold-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.2s, color 0.2s;
+            z-index: 2;
+            backdrop-filter: blur(4px);
+        }
+        .video-toggle-btn:hover {
+            background: var(--gold-color);
+            color: var(--dark-bg);
+            transform: scale(1.08);
+        }
+        .video-caption {
+            padding: 20px 22px;
+            background: #111;
+            border-top: 2px solid var(--gold-color);
+            flex-grow: 1;
+        }
+        .video-caption h3 {
+            color: var(--white);
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 6px;
+        }
+        .video-caption p {
+            color: #a8a8a8;
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+        .commercial-cta {
+            max-width: 760px;
+            margin: 26px auto 0;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid #262626;
+            border-radius: 8px;
+            padding: 13px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .commercial-cta-text h3 {
+            color: #e5e5e5;
+            font-size: 0.92rem;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+        .commercial-cta-text h3 span { color: var(--gold-color); }
+        .commercial-cta-text p {
+            color: #8c8c8c;
+            font-size: 0.76rem;
+            line-height: 1.4;
+            margin: 0;
+        }
+        .commercial-cta .btn-primary {
+            margin-top: 0;
+            padding: 8px 18px;
+            font-size: 0.74rem;
+            letter-spacing: 0.6px;
+            background: transparent;
+            border: 1px solid var(--gold-color);
+            color: var(--gold-color);
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+        .commercial-cta .btn-primary:hover {
+            background: var(--gold-color);
+            color: var(--dark-bg);
+        }
+        @media (max-width: 820px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+            .commercial-cta {
+                flex-direction: column;
+                text-align: center;
+                padding: 14px 16px;
+                gap: 12px;
+            }
+        }
+
         .protection { padding: 80px 20px; text-align: center; background: #0a0a0a; }
         .protection-grid {
             display: grid;
@@ -392,10 +570,6 @@
         .prot-card { padding: 40px; background: #1a1a1a; border: 1px dashed var(--gold-color); border-radius: 10px; }
         .prot-card i { font-size: 3rem; color: var(--gold-color); margin-bottom: 20px; }
         .prot-card h3 { color: var(--white); margin-bottom: 15px; }
-
-        @media (max-width: 768px) {
-            .slider-item { flex: 0 0 300px; }
-        }
 
         /* --- CONTACT FORM --- */
         .contact-section { padding: 80px 20px; background: var(--dark-secondary); }
@@ -956,6 +1130,59 @@
         <div class="slider-container" id="gallery-slider"></div>
         <p class="scroll-hint"><i class="fas fa-arrows-alt-h"></i> Scroll to explore more</p>
 
+        <div class="video-showcase" id="jmx-in-action">
+            <div class="video-showcase-header">
+                <span class="video-showcase-eyebrow"><i class="fas fa-video"></i> Commercial &amp; High-Scale Capability</span>
+                <div class="section-title">
+                    <h2>JMX in Action</h2>
+                    <div class="bar"></div>
+                </div>
+                <p>Real footage from our large-scale commercial job sites — complex curved soffits, high-elevation boarding, and precision multi-coat taping.</p>
+            </div>
+
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-frame">
+                        <span class="video-badge"><i class="fas fa-building"></i> Commercial Auditorium &bull; Curved Soffits</span>
+                        <video class="action-video" autoplay muted loop playsinline preload="metadata" poster="images/video-01-poster.jpg" aria-label="Commercial auditorium curved drywall ceiling and soffits in progress">
+                            <source src="images/video-01.mp4" type="video/mp4">
+                        </video>
+                        <button type="button" class="video-toggle-btn" aria-label="Pause video" title="Pause / Play">
+                            <i class="fas fa-pause"></i>
+                        </button>
+                    </div>
+                    <div class="video-caption">
+                        <h3>Architectural Curved Soffits &amp; Dome Finishing</h3>
+                        <p>Multi-tier curved drywall ceilings, recessed light coves, and seamless Level 4 finishing executed at commercial height.</p>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-frame">
+                        <span class="video-badge"><i class="fas fa-hard-hat"></i> Industrial Facility &bull; High-Wall Taping</span>
+                        <video class="action-video" autoplay muted loop playsinline preload="metadata" poster="images/video-02-poster.jpg" aria-label="Large industrial facility high-wall drywall boarding and taping">
+                            <source src="images/video-02.mp4" type="video/mp4">
+                        </video>
+                        <button type="button" class="video-toggle-btn" aria-label="Pause video" title="Pause / Play">
+                            <i class="fas fa-pause"></i>
+                        </button>
+                    </div>
+                    <div class="video-caption">
+                        <h3>Large-Scale Commercial &amp; Industrial Drywall</h3>
+                        <p>Lift-certified crew delivering straight, paint-ready high walls and clean job-site coordination for general contractors.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="commercial-cta">
+                <div class="commercial-cta-text">
+                    <h3>Have a <span>Commercial or Multi-Family</span> Project?</h3>
+                    <p>WCB Alberta insured, $2M liability coverage, and experienced crews ready for tight commercial schedules.</p>
+                </div>
+                <a href="#contact" class="btn-primary">Let's Talk</a>
+            </div>
+        </div>
+
         <div class="protection">
             <h2 style="font-family: 'Bebas Neue', sans-serif; color: var(--white); text-transform: uppercase; font-size: 3rem; letter-spacing: 1px;">Job Site Protection</h2>
             <div style="width: 80px; height: 4px; background: var(--gold-color); margin: 20px auto;"></div>
@@ -1124,6 +1351,7 @@
         const API_BASE = '/api';
         const GALLERY_ITEMS = [
             { src: 'images/g-01.jpg',  alt: 'Architectural Arched & Barrel Ceiling', caption: 'Custom Arched Ceiling - Level 4 Finish' },
+            { src: 'images/g-15.jpg',  alt: 'Custom Coffered Ceiling Taping & Multi-Coat Joint Finishing', caption: 'Custom Coffered Ceiling Taping & Multi-Coat Joint Finishing' },
             { src: 'images/g-02.jpg',  alt: 'Precision Skim Coating in Progress',   caption: 'Precision Skim Coating - Level 5 Smooth Finish' },
             { src: 'images/g-03.jpg',  alt: 'Commercial Level 4 Drywall Taping',     caption: 'Commercial Level 4 Taping & Joint Finishing', pos: 'center 35%' },
             { src: 'images/g-04.webp', alt: 'High Commercial Ceilings & Recessed Cuts', caption: 'High Ceilings & Recessed Architectural Details' },
@@ -1151,6 +1379,66 @@
             `).join('');
         }
         renderGallery();
+
+        function initActionVideos() {
+            const frames = document.querySelectorAll('#jmx-in-action .video-frame');
+            const updateBtn = (video, btn) => {
+                const icon = btn.querySelector('i');
+                if (video.paused) {
+                    icon.className = 'fas fa-play';
+                    btn.setAttribute('aria-label', 'Play video');
+                } else {
+                    icon.className = 'fas fa-pause';
+                    btn.setAttribute('aria-label', 'Pause video');
+                }
+            };
+
+            const observer = ('IntersectionObserver' in window)
+                ? new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        const video = entry.target;
+                        const btn = video.parentElement.querySelector('.video-toggle-btn');
+                        if (entry.isIntersecting) {
+                            if (video.dataset.userPaused !== 'true') {
+                                video.play().catch(() => {});
+                            }
+                        } else if (!video.paused) {
+                            video.pause();
+                        }
+                        if (btn) updateBtn(video, btn);
+                    });
+                }, { threshold: 0.25 })
+                : null;
+
+            frames.forEach((frame) => {
+                const video = frame.querySelector('video');
+                const btn = frame.querySelector('.video-toggle-btn');
+                if (!video || !btn) return;
+                video.muted = true;
+
+                const togglePlayback = () => {
+                    if (video.paused) {
+                        video.dataset.userPaused = 'false';
+                        video.play().catch(() => {});
+                    } else {
+                        video.dataset.userPaused = 'true';
+                        video.pause();
+                    }
+                    updateBtn(video, btn);
+                };
+
+                btn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    togglePlayback();
+                });
+                frame.addEventListener('click', togglePlayback);
+                video.addEventListener('play', () => updateBtn(video, btn));
+                video.addEventListener('pause', () => updateBtn(video, btn));
+
+                if (observer) observer.observe(video);
+            });
+        }
+        initActionVideos();
 
         const navToggle = document.getElementById('nav-toggle');
         const navLinks = document.getElementById('nav-links');

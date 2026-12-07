@@ -13,7 +13,8 @@
     "rewrite": "/index.html"
   },
   "mimeTypes": {
-    ".webp": "image/webp"
+    ".webp": "image/webp",
+    ".mp4": "video/mp4"
   },
   "globalHeaders": {
     "X-Content-Type-Options": "nosniff",
